@@ -1,2 +1,5 @@
 name: 'squad'
-eval_splits: [validation, test]  # no need to train (too big dataset)
+eval_splits: [validation, test]  # no need train set in evaluation
+bm25:            
+  k1: 0.9
+  b: 0.75

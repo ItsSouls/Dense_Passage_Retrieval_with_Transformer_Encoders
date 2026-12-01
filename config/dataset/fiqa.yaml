@@ -1,2 +1,5 @@
 name: 'fiqa'
 eval_splits: [train, validation, test]
+bm25:          
+  k1: 2.0
+  b: 0.75
